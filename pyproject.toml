@@ -9,7 +9,7 @@ license-files = []
 formal_name = "Audio File Rename Service"
 description = "Look up songs and rename audio files in a folder."
 sources = [
-    "src/audiorenameservice",
+    "src/app",
 ]
 requires = [
     "shazamio==0.9.0",
