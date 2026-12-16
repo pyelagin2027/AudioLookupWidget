@@ -2,6 +2,8 @@
 
 Desktop app that identifies MP3 files in a folder and renames them to `Artist - Title.mp3`.
 
+NOTE: This aplication was created for person use and tested with up to 20 files at a time. It probabluy has bugs since testig for usecases was limited.
+
 (There will be upgrade for .WAV format soon!)
 
 
