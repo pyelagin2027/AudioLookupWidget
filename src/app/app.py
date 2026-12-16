@@ -65,6 +65,7 @@ class FolderSelectorApp(toga.App):
             for item in selected_path.iterdir():    
                 print(f"ITEM: {item.name}")
             
+            #TODO: This should be refactored into a function.
             self.track_label.text = "Tracks:\n" + "\n".join(item.name for item in selected_path.iterdir() if item.is_file())
         else:
             self.folder_label.text = "Selection canceled."
@@ -75,6 +76,8 @@ class FolderSelectorApp(toga.App):
         # Run the async rename_audio function in the event loop 
         await rename_audio(str(self.dir_path))
         # Update the track label after renaming
+        
+        #TODO: This should be refactored into a function.
         self.track_label.text = "Tracks:\n" + "\n".join(item.name for item in self.dir_path.iterdir() if item.is_file())
         
 def main():
