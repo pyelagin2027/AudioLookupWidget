@@ -4,7 +4,7 @@ Desktop app that identifies MP3 files in a folder and renames them to `Artist - 
 
 It's SAAS that uses Toga for UI rather then a Web Browser.
 
-NOTE: This aplication was created for person use and tested with up to 20 files at a time. It probabluy has bugs since testig for usecases was limited.
+NOTE: This aplication was created for personal use and tested with up to 20 files at a time. It probabluy has bugs since testig for usecases was limited.
 
 (There will be upgrade for .WAV format soon!)
 
