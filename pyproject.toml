@@ -1,0 +1,27 @@
+[tool.briefcase]
+project_name = "Audio Lookup Widget"
+bundle = "org.example"
+version = "0.1.0"
+license = "MIT"
+license-files = []
+
+[tool.briefcase.app.audiorenameservice]
+formal_name = "Audio File Rename Service"
+description = "Look up songs and rename audio files in a folder."
+sources = [
+    "src/audiorenameservice",
+]
+requires = [
+    "shazamio==0.9.0",
+]
+
+[tool.briefcase.app.audiorenameservice.macOS]
+requires = [
+    "toga-cocoa~=0.6.0",
+    "std-nslog~=2.0.0; python_version < '3.14'",
+]
+
+[tool.briefcase.app.audiorenameservice.windows]
+requires = [
+    "toga-winforms~=0.6.0",
+]
